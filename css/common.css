@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    /* overflow: hidden; */
+}
+
+.h-font {
+    font-family: 'Merienda', cursive;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.nav-link:hover{
+    font-weight: 300;
+    letter-spacing: 2px;
+    font-size: 15px;
+    transition: all .3s ease-in;
+
+}
+
+
+
+
+.custom-bg {
+    background-color: hsl(0, 0%, 100%) !important;
+    color: black;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.custom-bg:hover {
+    background-color: hsl(0, 3%, 7%) !important;
+    color: rgb(255, 248, 248);
+    transition: ease-in-out 0.4s;
+
+}
+
+.btn-custom {
+    background-color: rgb(74, 73, 73);
+    color: #fcf4f4;
+}
+
+.btn-custom:hover {
+    background-color: rgb(250, 236, 236);
+    color: #0e0e0e;
+    font-size: 15px;
+    transition: all ease 0.3s;
+}
+
+.custom-alert{
+    position: fixed;
+    top:80px;
+    right:25px;
+    z-index: 1111;
+
+}
+
+@media screen and (max-width: 575px) {
+    .availability-form {
+        background-color: #383839;
+        margin-top: 0px;
+        padding: 0 35px;
+
+    }
+}
+
+.h-line {
+    width: 150px;
+    margin: 0 auto;
+    height: 1.7px;
+}
+
+
+
+
+
+.fac_card:hover{
+   width: 200px;
+   transition: all .4s ease-in;
+
+
+}
+
+
